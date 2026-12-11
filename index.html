@@ -15,7 +15,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"The Language of Constraints","alternativeHeadline":"Specific constraint prompting: how to direct generative AI",
 "author":{"@type":"Person","name":"A. Monrose","url":"https://youtube.com/@amonrosewords"},"contributor":{"@type":"Thing","name":"Claude (Anthropic)"},
-"datePublished":"2026-11-21","dateModified":"2026-11-21","inLanguage":"en","keywords":"specific constraint prompting, Suno, AI music, image prompting",
+"datePublished":"2026-11-21","dateModified":"2026-12-01","inLanguage":"en","keywords":"specific constraint prompting, Suno, AI music, image prompting",
 "description":"Specific constraint prompting: a free manual on directing generative AI without giving up authorship. Thirteen principles, tested on Suno songs and on picture-book images. By A. Monrose, with Claude."}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -224,11 +224,11 @@ nav.toc h3:first-of-type{margin-top:0}
   <p class="kicker">Specific constraint prompting: how to direct generative AI</p>
   <h1>The Language of Constraints</h1>
   <p class="sub">A manual for directing generative systems without surrendering authorship: the grammar, music in practice, and images.</p>
-  <p class="byline">A. Monrose, with Claude · November 2026</p>
+  <p class="byline">A. Monrose, with Claude · updated December 2026</p>
 </header>
 
 <div class="thesis">
-  <p>A generative system given freedom will give you the average.</p>
+  <p>A generative system given freedom will tend to give you the average.</p>
   <p>Not because it lacks capability. Because the average is what freedom selects for.</p>
   <p>Everything that follows is a grammar for taking freedom away.</p>
 </div>
@@ -292,13 +292,14 @@ nav.toc h3:first-of-type{margin-top:0}
     <li><a href="#i4">3.4 · What constraint can’t hold</a></li>
   </ol>
   <h3>Finally</h3>
-  <ol><li><a href="#judgement">The part that doesn’t transfer</a></li></ol>
+  <ol><li><a href="#judgement">The part that doesn’t transfer</a></li><li><a href="#appendix">Appendix · The experiments</a></li></ol>
 </nav>
 
 <h2 class="part" id="part1">Part One · The grammar</h2>
 <section id="why">
   <h3 class="p">Why freedom yields the average</h3>
   <p>These systems work by predicting what is likely. Given a broad instruction, an enormous number of outputs satisfy it, and the system selects from the densest region of that space — which is, by definition, the most typical answer. Vagueness is not an invitation to invent. It is an instruction to interpolate.</p>
+  <p>Constraint lowers how <em>typical</em> a result is; it does not make it <em>original</em>. Specificity closes the obvious routes. Whether what remains is any good is still a judgement — which is what Principle 11 is for.</p>
   <p>This is why asking for originality fails so reliably. <em>Unique</em>, <em>original</em>, <em>unconventional</em> and <em>surprising</em> are not instructions. They are compliments. They describe how you would like to feel about the result, and they tell the system nothing about what to do.</p>
 
   <div class="ab">
@@ -486,7 +487,7 @@ not yet</div>
   <p>A role invites a performance. "A witness telling what he saw" sounds precise, but a witness has feelings about what he witnessed, and the system sang them. "Controlled anger, biting off the ends of lines" is a set of acting techniques, and a literal system executes techniques one by one: mannerisms with no person underneath. What worked was behaviour you can verify by listening: <em>singing on a narrow, level melody, exactly the same tone from first line to last, no emphasis.</em></p>
   <div class="ab">
     <div class="a"><span class="t">A role to play</span><p>Write as a sceptical expert.</p></div>
-    <div class="b"><span class="t">Behaviour to check</span><p>Every claim carries a number or a source. No hedging words. State the strongest objection before the conclusion.</p></div>
+    <div class="b"><span class="t">Behaviour to check</span><p>Every claim carries a number or a source. Uncertainty stated, with its reason. State the strongest objection before the conclusion.</p></div>
   </div>
   <h4>Three habits that go with it</h4>
   <ul class="plain">
@@ -552,7 +553,7 @@ not yet</div>
   <p><strong>Architecture:</strong> no function longer than fifteen lines; no shared state; errors handled at the boundary only. <strong>Negatives:</strong> no new dependencies; no abstraction introduced for a single use. <strong>One variable at a time</strong> is not a suggestion here — it is how debugging works, and it is the same principle.</p>
 
   <h4>Analysis and thinking</h4>
-  <p><strong>Architecture:</strong> state the strongest counter-argument before the conclusion. <strong>Contradiction:</strong> argue the case you find least congenial, at full strength. <strong>Negatives:</strong> no hedging, no both-sides framing, no appeal to consensus. <strong>Curate the outlier:</strong> generate several framings and keep the one that makes you uncomfortable, because that is the one carrying information you didn't already hold.</p>
+  <p><strong>Architecture:</strong> state the strongest counter-argument before the conclusion. <strong>Contradiction:</strong> argue the case you find least congenial, at full strength. <strong>Negatives:</strong> no unsupported certainty, no both-sides framing used to avoid a conclusion. State confidence in proportion to the evidence. <strong>Curate the outlier:</strong> generate several framings and keep the one that tests your assumptions, then check whether it holds. An uncomfortable answer is worth examining, not worth believing.</p>
 </section>
 
 <h2 class="part" id="part2">Part Two · Music in practice</h2>
@@ -669,6 +670,9 @@ for someone who would only</div>
   <div class="lyric">I thought I heard you say
 no
 not yet</div>
+
+  <h3>Phonetic spelling</h3>
+  <p>The lyric field is read as sound, not meaning. When a word is sung wrong — a name, a word with two pronunciations (<em>live</em>, <em>read</em>, <em>tear</em>, <em>wind</em>), a stress in the wrong place — respell it the way it should sound: <em>liv</em> or <em>lyve</em>, <em>red</em>, <em>tair</em>, <em>wynd</em>. Change only the words the system actually gets wrong, check each fix by listening, and keep the correctly spelled lyric for anything you publish: the respelling is an instruction, not the text.</p>
 
   <h3>Performance tags</h3>
   <p>Some systems respond to tags in the lyric field more reliably than to general style instructions. Use them where they mark a meaningful change, not as decoration.</p>
@@ -1045,8 +1049,28 @@ No drums, no swells, no reverb, no full singing voice anywhere.</div>
   </p>
   <p>Constraints remove options, and removing options is the most reliable way to keep a probability-driven system away from its comfort zone. The objective is not to make a machine strange. It is to make the obvious answer unavailable, and then to recognise the unusual answer that still works.</p>
   <p>There is a word for the arrangement this describes, and it is more precise than collaboration or partnership. <strong>Mutualism</strong> — two parties of different kinds, each supplying what the other structurally lacks, producing what neither reaches alone. The machine brings fluency without judgement, range without stake. The person brings vision, taste built over a lifetime, and the capacity to care how it turns out. Remove the human half and there is no mutualism, only a system averaging in the dark.</p>
-  <p>This is not a music skill, or a writing skill, or a technical one. It is the general skill of staying the author while the tools get loud — and when the next capable thing arrives, the method is the same. Constrain it. Contradict it. Generate ten. Keep the strangest. Never mistake the tool's fluency for your own judgement.</p>
+  <p>This is not a music skill, or a writing skill, or a technical one. It is the general skill of staying the author while the tools get loud — and when the next capable thing arrives, the method is the same. Constrain it. Contradict it. Generate ten. Keep the surprise that serves the work. Never mistake the tool's fluency for your own judgement.</p>
 </div>
+
+<h2 class="part" id="appendix">Appendix · The experiments</h2>
+<section>
+  <p>What each experiment in this manual rests on, as far as it was recorded. Where something wasn't kept, that's said rather than reconstructed. The manual is not an academic paper, but anyone should be able to see how much weight each claim can bear, and to run the test again.</p>
+
+  <h4>Six verbs and a seventh (Why freedom yields the average)</h4>
+  <p><strong>Recorded:</strong> six continuations of one short piece of fiction, changing only the verb (<em>chronicle, weave, draft, craft, write, continue</em>); a seventh with the verb <em>write</em> and five structural instructions, all listed in the text; the six scored blind on nine dimensions. <strong>Not recorded:</strong> the language model and version, the source fiction, the outputs themselves, how many runs there were, and who did the scoring. Treat it as a demonstration, not a measurement: easy to repeat, and worth repeating.</p>
+
+  <h4>Three image prompts (3.1)</h4>
+  <p><strong>Recorded:</strong> three prompts, given in full in 3.1; each run twice on Suno’s image model and twice on ChatGPT, in fresh chats with nothing attached: twelve pictures, all described in 3.1. <strong>Not recorded:</strong> the version of either image model, or an independent judge. The findings are what anyone can check by looking: whether each picture followed each stated decision.</p>
+
+  <h4>Six near misses on v6 (What v6 changed)</h4>
+  <p><strong>Recorded:</strong> the songs and the rules drawn from them, in the text. Keepers were chosen by ear, by the writer. <strong>Not recorded here:</strong> the full prompts for every take, and how many takes were generated before one was kept.</p>
+
+  <h4>Five takes per prompt (Never Be One Again, November 30, 2026)</h4>
+  <p>A check on one comparison from the method videos, prompted by a reader’s point that one A/B pass can’t tell a prompt from a lucky roll. <strong>Model:</strong> Suno v6; Advanced mode, male voice, Weirdness 50%, Style Influence 75%, Variety off. <strong>Prompts:</strong> the two style prompts and lyric sheets exactly as used in the video. <strong>Generations:</strong> three per prompt, the first five takes of each kept in order; nothing selected out. <strong>Sections:</strong> from Suno’s lyric timing. <strong>Measures:</strong> loudness and loudness range (EBU R128); verse 2 brightness (spectral centroid); the reprise measured on the music alone, with the voice separated out (MDX-Net Inst HQ 3), in short-term loudness against verse 2, treating anything within about 2 dB as no change. <strong>Results:</strong> the darker second verse held (median centroid 1,848 Hz against 1,386 Hz); the quieter reprise held in part (a quiet start in 3 of 5 takes for the prompt that named it in the section’s own tag, 1 of 5 for the one that didn’t, each lasting about 15 seconds); the difference in loudness range did not hold. <strong>Not settled:</strong> five takes is still a small sample, and nobody listened blind. A first pass measured the reprise with the voice included and reached the opposite conclusion; it was caught and redone. The code and numbers are kept and can be shared.</p>
+
+  <h4>How many constraints</h4>
+  <p>The table is a working rule of thumb from one project, as it says. It was not counted or measured.</p>
+</section>
 
 <footer>
   <p>A. Monrose, with Claude. Our manual: written together, from the songs and pictures we made this way. First published November 21, 2026.</p>
