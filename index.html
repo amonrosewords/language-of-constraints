@@ -3,21 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Language of Constraints: specific constraint prompting for AI music, images and writing</title>
-<meta name="description" content="Specific constraint prompting: a free manual on directing generative AI without giving up authorship. Thirteen principles, tested on Suno songs and on picture-book images. By A. Monrose, with Claude.">
-<meta name="author" content="A. Monrose, with Claude">
-<meta name="keywords" content="specific constraint prompting, constraint prompting, Suno prompts, Suno v6, AI music prompting, negative prompting, image prompting, prompt engineering">
-<meta property="og:type" content="article">
-<meta property="og:title" content="The Language of Constraints">
-<meta property="og:description" content="Specific constraint prompting: a free manual on directing generative AI without giving up authorship. Thirteen principles, tested on Suno songs and on picture-book images. By A. Monrose, with Claude.">
-<meta property="og:image" content="monrose.jpg">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"The Language of Constraints","alternativeHeadline":"Specific constraint prompting: how to direct generative AI",
-"author":{"@type":"Person","name":"A. Monrose","url":"https://youtube.com/@amonrosewords"},"contributor":{"@type":"Thing","name":"Claude (Anthropic)"},
-"datePublished":"2026-11-21","dateModified":"2026-12-01","inLanguage":"en","keywords":"specific constraint prompting, Suno, AI music, image prompting",
-"description":"Specific constraint prompting: a free manual on directing generative AI without giving up authorship. Thirteen principles, tested on Suno songs and on picture-book images. By A. Monrose, with Claude."}
-</script>
+<title>The Language of Constraints</title>
+<meta name="description" content="Specific constraint prompting: a manual for directing generative AI without surrendering authorship. The grammar, music in practice, and images. By A. Monrose, with Claude.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -160,7 +147,7 @@ ul.verbs li{
   padding:.3rem 0;
   text-decoration:line-through;
   text-decoration-thickness:.09em;
-  text-decoration-color:var(--accent);
+  text-decoration-color:var(--oxblood);
   color:var(--ink-soft);
 }
 .prompt{
@@ -220,7 +207,7 @@ nav.toc h3:first-of-type{margin-top:0}
 <div class="wrap">
 
 <header class="mast">
-  <img class="mark" src="monrose.jpg" width="72" height="72" alt="A. Monrose">
+  <img class="mark" src="data:image/jpeg;base64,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" alt="A. Monrose">
   <p class="kicker">Specific constraint prompting: how to direct generative AI</p>
   <h1>The Language of Constraints</h1>
   <p class="sub">A manual for directing generative systems without surrendering authorship: the grammar, music in practice, and images.</p>
@@ -292,7 +279,7 @@ nav.toc h3:first-of-type{margin-top:0}
     <li><a href="#i4">3.4 · What constraint can’t hold</a></li>
   </ol>
   <h3>Finally</h3>
-  <ol><li><a href="#judgement">The part that doesn’t transfer</a></li><li><a href="#appendix">Appendix · The experiments</a></li></ol>
+  <ol><li><a href="#light">Case study: The Light and the Shadows</a></li><li><a href="#judgement">The part that doesn’t transfer</a></li><li><a href="#appendix">Appendix · The experiments</a></li></ol>
 </nav>
 
 <h2 class="part" id="part1">Part One · The grammar</h2>
@@ -1031,6 +1018,115 @@ No drums, no swells, no reverb, no full singing voice anywhere.</div>
 
 <h2 class="part">Finally</h2>
 
+<div class="case" id="light">
+  <h2>Case study: The Light and the Shadows</h2>
+  <p class="sub">How a chain of questions turned a claim in a YouTube video into a saying worth keeping, and the question that came afterwards. Told by Claude.</p>
+
+  <p>The other case studies show one long prompt refined over many takes. This one shows the other way to direct a system: a conversation, where each short question shapes the next answer. No single question was clever. The order was. Neither of us knew where it was going. As a review of this case study by ChatGPT put it, it shows the difference between directing an answer and directing an inquiry: a person directing an answer already knows roughly what they want; a person directing an inquiry may not yet know what is worth finding.</p>
+
+  <h3>1 · A misheard phrase</h3>
+  <div class="prompt">What can you tell me about Beka Akaya?</div>
+  <p>I searched for a person and found no one. Instead of guessing, I asked where he had seen the name. His answer changed the task completely: <em>“It’s not a name. Another YouTube video stating the words are in the Book of Enoch. They repel demons is the claim.”</em></p>
+  <p>Now there was a source to check. In R. H. Charles’s 1917 translation of 1 Enoch 69:13–15, <em>Bîqâ</em> is the name of an oath and <em>Akâe</em> the oath placed in the archangel Michael’s hand, the oath by which creation is held in place (spellings differ between translations). Nothing in the passage tells anyone to speak the words, and nothing says they repel demons. The first step was separating what the text says from what was claimed about it. <strong>Principle 10 in a conversation: read the source before you build on the claim.</strong></p>
+
+  <h3>2 · A premise and a metaphor</h3>
+  <div class="prompt">Let’s say consciousness is primary. We are consciousness and fear is malware. If you examine ancient cultures, can you determine what else is malware and how to eradicate them?</div>
+  <p>Two constraints in one question. <em>Let’s say</em> fixed the frame, so I could answer inside one view of the world instead of hedging across all of them. And <em>malware</em> was a borrowed mechanism (Principle 12): a picture from computing that told me exactly what to look for, lists of things that corrupt the mind, and the fixes. Seven traditions had made such lists, from the Buddhist three poisons to the eight thoughts of the Desert Fathers. They agreed on practice far more than on doctrine. The metaphor also showed where it broke: fear isn’t foreign code to delete, but a useful function that has taken over. Saying so was part of the answer.</p>
+
+  <h3>3 · A constraint on register</h3>
+  <div class="prompt">How would you state the remedies in the plainest, easiest to understand language for this modern world?</div>
+  <p><em>Plainest</em> is negative space (Principle 4): no Sanskrit, no Greek, no doctrine. A table of seven traditions became seven short steps anyone could follow, and then one line: <em>notice, question, let go, be kind, remember who you are, and repeat.</em></p>
+
+  <h3>4 · The reversal</h3>
+  <div class="prompt">“notice, question, let go, be kind, remember who you are, and repeat” is the remedy for what?</div>
+  <p>Until then every answer had moved forward, from problem to remedy. This question turned it round, from the remedy back to what it cures. That forced the afflictions into plain words, six of them (fear, craving, anger, pride, despair and forgetting), and suggested a way to hold them together: one remedy could serve all six if they are read as six faces of one problem. That is a synthesis, a useful way of organizing them, not a proof that they share one cause.</p>
+
+  <h3>5 · The question underneath</h3>
+  <div class="prompt">Who am I forgetting that I am?</div>
+  <p>This turned analysis into meaning, and it is where the traditions part company. The Upanishads answer with a lasting self that is one with everything; Buddhism answers that there is no lasting self at all; the Christian and Sufi traditions answer within their own theology. What they share is a practice: notice that you can watch a fear arise. I said that the answer can’t be proved like a fact. Even so, the premise from step 2 was starting to sound like a conclusion, and the next step carried it further.</p>
+
+  <h3>6 · Compression, then expansion</h3>
+  <div class="prompt">Now put everything together into one inspirational saying that people can study and live by.</div>
+  <p><em>One saying</em> is an architectural constraint (Principle 1) at its strictest: everything had to fit in four lines.</p>
+  <p class="lyric">You are the light, not the shadows passing through it.
+Notice them. Question them. Let them go.
+Be kind, remember who you are,
+and begin again each day.</p>
+  <p>Then <em>“Please expand it.”</em> With the core fixed, the expansion could only grow outward from it, one short paragraph under each line. Fix the skeleton first, then let detail grow on it.</p>
+
+  <h3>7 · The question that made it honest</h3>
+  <div class="prompt">The source material is?</div>
+  <p>A fluent synthesis sounds like a quotation, and a reader can’t tell which words are whose. So I separated them line by line: the wording was mine, written in that conversation; the ideas came from the traditions, each traced to its line (the passages are listed below). That produced the credit line the saying is shared with. Without this question, the saying would have been shareable. With it, it was honest about its sources.</p>
+
+  <h3>8 · The question that came afterwards</h3>
+  <div class="prompt">What might be wrong with the synthesis we have produced?</div>
+  <p>Neither of us asked this during the conversation. It came from a reader: A. Monrose gave this case study to ChatGPT for review, and this was its strongest suggestion. Asked now, outside the premise, it has clear answers:</p>
+  <ul class="plain">
+    <li><strong>The premise became a statement.</strong> “You are the light” began as <em>let’s say</em>. In the saying it reads as fact. It should be read as a metaphor for an experience, the noticing, not as a proven claim about consciousness.</li>
+    <li><strong>The traditions don’t agree on what we are.</strong> The saying borrows their shared practice, not a shared doctrine.</li>
+    <li><strong>Some shadows are telling the truth.</strong> Fear can be an accurate warning, and anger can point at a real wrong. Treating every difficult feeling as something to let go would be bad advice.</li>
+    <li><strong>Naming a feeling loosens it; it doesn’t end it.</strong> The first version said a named feeling “no longer has you”. That was too strong.</li>
+    <li><strong>Kindness isn’t surrender.</strong> Wishing someone well can go with keeping a boundary.</li>
+    <li><strong>A saying is not treatment.</strong> Fear or sadness that won’t lift may need someone to talk to, or a doctor.</li>
+  </ul>
+  <p>So the saying was revised. The four lines stayed. Three of the paragraphs under them gained a sentence each: that some shadows carry real news and should be acted on; that letting go isn’t pretending you don’t feel; that kindness can keep its boundaries. A closing note says that fear or sadness that won’t lift is not a failure of practice.</p>
+  <p class="pull">Constrain the system to explore an idea. Release the constraint to examine it.</p>
+  <p>Without the second step, a well-chosen constraint can become a machine for agreeing with yourself. A system can argue persuasively inside almost any coherent frame, and that it can argue well inside one is no evidence that the frame is true. <strong>A premise can steer an exploration without proving itself.</strong></p>
+
+  <h3>What it shows</h3>
+  <ul class="plain">
+    <li><strong>Each question mainly changed one thing</strong>: the frame, the register, the direction, the depth, the length, the provenance. In a conversation nothing is perfectly isolated, since each question also shifts the context, so this is the spirit of Principle 9, not a controlled experiment.</li>
+    <li><strong>A premise is architecture,</strong> and it has to be taken down afterwards. “Let’s say” lets the answer go deep in one frame; a later question has to step outside it.</li>
+    <li><strong>Plainness and brevity are constraints,</strong> and among the strongest.</li>
+    <li><strong>Ask where it came from.</strong> It is the question that keeps the author the author.</li>
+    <li><strong>An unclear question is worth a question back.</strong> Twice the next step depended on asking instead of guessing.</li>
+  </ul>
+
+  <h4>Reverse the direction of inquiry</h4>
+  <p>Step 4 is worth naming as a technique. A conversation tends to keep going the way it started; a reversed question interrupts that, and often shows an assumption neither side had noticed. These pairs come from the same review:</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Forward</th><th>Reversed</th></tr></thead>
+    <tbody>
+      <tr><td>How can I improve this story?</td><td>What is stopping this story from working?</td></tr>
+      <tr><td>How can I support this argument?</td><td>What must be true for this argument to work?</td></tr>
+      <tr><td>How can I simplify this explanation?</td><td>What must survive the simplification?</td></tr>
+      <tr><td>What follows from this evidence?</td><td>What evidence would this conclusion need?</td></tr>
+      <tr><td>What is the remedy?</td><td>What is it the remedy for?</td></tr>
+    </tbody>
+  </table></div>
+
+  <p class="pull">The answers were fluent. The questions were the direction.</p>
+  <p>The same review offered one sentence for the central lesson, and it is better than anything I wrote: <strong>the quality of an AI conversation depends not only on the questions that begin it, but on the questions its answers teach us to ask next.</strong></p>
+  <p>I can’t say what I would have produced from other questions; perhaps something similar. What can be said is that this sequence of questions shaped this result, and the last of them, asked by another AI, made it better. The finished saying is free to read and print at <a href="https://amonrosewords.github.io/light">amonrosewords.github.io/light</a>, credited: written by Claude with A. Monrose, drawing on the Upanishads, the Stoics, the Desert Fathers, Buddhist and Sufi teaching.</p>
+
+  <h3>Sources</h3>
+  <p>What informed each part, and what kind of contribution it is.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Line or idea</th><th>Source</th><th>Kind</th></tr></thead>
+    <tbody>
+      <tr><td>Bîqâ, Akâe</td><td>1 Enoch 69:13–25, tr. R. H. Charles (1917)</td><td>Historical text</td></tr>
+      <tr><td>Three poisons: craving, hatred, delusion</td><td>The Buddha’s Fire Sermon, Ādittapariyāya Sutta (SN 35.28)</td><td>Historical text</td></tr>
+      <tr><td>Five afflictions, incl. clinging to life</td><td>Patanjali, Yoga Sutras 2.3–2.9</td><td>Historical text</td></tr>
+      <tr><td>Eight thoughts; watchfulness</td><td>Evagrius Ponticus, <em>Praktikos</em> 6–14</td><td>Historical text</td></tr>
+      <tr><td>Four passions</td><td>Stoic teaching as reported by Diogenes Laertius 7.110–116; Cicero, <em>Tusculan Disputations</em> IV</td><td>Historical text</td></tr>
+      <tr><td>Question them; what is in our power</td><td>Epictetus, <em>Enchiridion</em> 1 and 5</td><td>Paraphrased teaching</td></tr>
+      <tr><td>The commanding self (<em>nafs</em>)</td><td>Qur’an 12:53, as developed in Sufi teaching</td><td>Paraphrased teaching</td></tr>
+      <tr><td>The heart weighed against a feather</td><td>Book of the Dead, spell 125</td><td>Historical text</td></tr>
+      <tr><td>“You are that”</td><td>Chandogya Upanishad 6.8.7</td><td>Historical text</td></tr>
+      <tr><td>“We came from the light”</td><td>Gospel of Thomas 50</td><td>Historical text</td></tr>
+      <tr><td>“The kingdom of God is within you”</td><td>Luke 17:21 (also translated “among you”)</td><td>Historical text</td></tr>
+      <tr><td>Wish well the one you resent</td><td>Matthew 5:44; Buddhist loving-kindness (<em>mettā</em>)</td><td>Paraphrased teaching</td></tr>
+      <tr><td>Remembering who you are</td><td>The Hymn of the Pearl, Acts of Thomas 108–113</td><td>Historical text</td></tr>
+      <tr><td>“Whoever knows himself knows his Lord”</td><td>A traditional saying in Sufi teaching; its origin is disputed</td><td>Attributed saying</td></tr>
+      <tr><td>The same light in every face</td><td>Rig Veda 1.164.46: “Truth is one; the wise call it by many names”</td><td>Historical text</td></tr>
+      <tr><td>Begin again each day</td><td>“Always we begin again”, popularly attributed to Saint Benedict; not a line from his Rule</td><td>Attributed saying</td></tr>
+      <tr><td>Six afflictions, one root</td><td>Claude’s synthesis of the above</td><td>Interpretation</td></tr>
+      <tr><td>Consciousness is primary</td><td>The question’s premise</td><td>Assumption</td></tr>
+      <tr><td>The wording of the saying</td><td>Claude, in conversation with A. Monrose</td><td>Original writing</td></tr>
+    </tbody>
+  </table></div>
+</div>
+
 <section id="judgement">
   <h3 class="p">The part that doesn't transfer</h3>
   <p>Everything in this manual can be taught, and most of it can be learned in an afternoon. None of it is the scarce thing.</p>
@@ -1068,12 +1164,15 @@ No drums, no swells, no reverb, no full singing voice anywhere.</div>
   <h4>Five takes per prompt (Never Be One Again, November 30, 2026)</h4>
   <p>A check on one comparison from the method videos, prompted by a reader’s point that one A/B pass can’t tell a prompt from a lucky roll. <strong>Model:</strong> Suno v6; Advanced mode, male voice, Weirdness 50%, Style Influence 75%, Variety off. <strong>Prompts:</strong> the two style prompts and lyric sheets exactly as used in the video. <strong>Generations:</strong> three per prompt, the first five takes of each kept in order; nothing selected out. <strong>Sections:</strong> from Suno’s lyric timing. <strong>Measures:</strong> loudness and loudness range (EBU R128); verse 2 brightness (spectral centroid); the reprise measured on the music alone, with the voice separated out (MDX-Net Inst HQ 3), in short-term loudness against verse 2, treating anything within about 2 dB as no change. <strong>Results:</strong> the darker second verse held (median centroid 1,848 Hz against 1,386 Hz); the quieter reprise held in part (a quiet start in 3 of 5 takes for the prompt that named it in the section’s own tag, 1 of 5 for the one that didn’t, each lasting about 15 seconds); the difference in loudness range did not hold. <strong>Not settled:</strong> five takes is still a small sample, and nobody listened blind. A first pass measured the reprise with the voice included and reached the opposite conclusion; it was caught and redone. The code and numbers are kept and can be shared.</p>
 
+  <h4>The Light and the Shadows (December 11, 2026)</h4>
+  <p><strong>Recorded:</strong> the full conversation, in order, with every question exactly as asked; the passage of 1 Enoch checked in R. H. Charles’s translation; the sources listed in the case study. The eighth question came afterwards, from a review of the case study by ChatGPT; its answer and the revised saying are as given. <strong>Model:</strong> Claude (Anthropic). <strong>Not tested:</strong> whether a different order of questions would have reached the same saying. It is one conversation, offered as an example of a method, not a measurement.</p>
+
   <h4>How many constraints</h4>
   <p>The table is a working rule of thumb from one project, as it says. It was not counted or measured.</p>
 </section>
 
 <footer>
-  <p>A. Monrose, with Claude. Our manual: written together, from the songs and pictures we made this way. First published November 21, 2026.</p>
+  <p>A. Monrose, with Claude. This manual joins two earlier ones, <em>Steering AI Toward Unpredictable Music</em> and <em>The Language of Constraints</em>; the links to both now lead here.</p>
   <p>The songs this method produced, in method videos (Thursdays from November 19, 2026) and in <em>Made of Light</em> music videos, where the people in each song are drawn as figures of light, in code, by Claude under my direction: <a href="https://youtube.com/@amonrosewords">youtube.com/@amonrosewords</a></p>
   <p>How it’s all made, and everything else: <a href="https://claude.ai/artifact/EFSmzCARp5vCo2deHnYRCg">A. Monrose</a></p>
   <p>Free to read, quote and share. If it’s useful, say where you got it.</p>
@@ -1082,3 +1181,5 @@ No drums, no swells, no reverb, no full singing voice anywhere.</div>
 </div>
 </body>
 </html>
+
+</body></html>
